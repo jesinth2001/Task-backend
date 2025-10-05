@@ -1,0 +1,27 @@
+<html>
+
+  <head>
+    <style>
+      body { font-family: Arial, sans-serif; } .container { background: #f9f9f9;
+      padding: 20px; border-radius: 8px; } .otp { font-size: 24px; font-weight:
+      bold; color: #007bff; }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <h2>Hello {{name}},</h2>
+      {{#if isNewUser}}
+        <p>Thank you for signing up! Please use the OTP below to verify your
+          email:</p>
+      {{else}}
+        <p>You requested a new OTP. Please use the code below:</p>
+      {{/if}}
+      <p class="otp">{{otp}}</p>
+      <p>This OTP will expire in 15 minutes.</p>
+      <br />
+      <p>Best Regards,<br />My App Team</p>
+    </div>
+  </body>
+
+</html>
